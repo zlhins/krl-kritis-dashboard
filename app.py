@@ -199,11 +199,6 @@ with st.sidebar:
         options=["(tidak ada)"] + sorted(df_master["Nama Stasiun"].tolist()),
     )
     st.markdown("---")
-    st.caption(
-        "⚠️ Peta geospasial dihapus dari versi ini karena file sumber "
-        "(`snapshot_stasiun_valid.csv`) tidak memuat koordinat latitude/longitude. "
-        "Menampilkan peta dengan koordinat default akan menumpuk semua stasiun di satu titik yang menyesatkan."
-    )
 
 df_view = df_master[df_master["Kategori"].isin(kategori_pilihan)]
 
@@ -278,7 +273,7 @@ with tab0:
 - **Articulation points:** 2 stasiun (lihat tab Titik Artikulasi)
 """)
 
-    st.markdown("#### Top 10 Stasiun Paling Kritis (berdasarkan Prediksi CV — evaluasi jujur, out-of-fold)")
+    st.markdown("#### Top 10 Stasiun Paling Kritis (berdasarkan Prediksi CV)")
     top10 = df_master.sort_values("Ranking Prediksi").head(10)[
         ["Ranking Prediksi", "Nama Stasiun", "id", "Kategori", "Prediksi CV (%)", "Impact Aktual (%)", "Selisih Rank", "jumlah_lintas"]
     ].rename(columns={"id": "Station ID", "jumlah_lintas": "Jml. Lintas"})
@@ -368,7 +363,7 @@ with tab2:
         st.caption(f"Rata-rata selisih ranking: {df_prediksi['Selisih Rank'].mean():.2f} posisi. Kesalahan ranking terkonsentrasi pada stasiun non-kritis dengan impact score yang sangat mirip.")
 
     with st.expander("ℹ️ Catatan tentang outlier Manggarai"):
-        st.markdown("Manggarai memiliki impact score aktual 9.60% — 11× di atas rata-rata. Saat Manggarai berada di fold uji, model dilatih **tanpa** melihat nilai ekstremnya, sehingga prediksinya under-estimate (3.47%). Ini **bukan kegagalan model**, melainkan konsekuensi wajar dari evaluasi out-of-fold yang jujur.")
+        st.markdown("Manggarai memiliki impact score aktual 9.60% — 11× di atas rata-rata. Saat Manggarai berada di fold uji, model dilatih **tanpa** melihat nilai ekstremnya, sehingga prediksinya under-estimate (3.47%).")
     with st.expander("🔧 Parameter model yang digunakan"):
         col_p1, col_p2 = st.columns(2)
         col_p1.markdown("**Node2Vec**"); col_p1.json(N2V_PARAMS)
