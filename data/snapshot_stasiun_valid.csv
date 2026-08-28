@@ -1,0 +1,95 @@
+uid,id,name,type,metadata,created_at,updated_at,daop
+st_krl_clt,CLT,CILEBUT,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_csk,CSK,CISAUK,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_cta,CTA,CITAYAM,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_ctr,CTR,CITERAS,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_cuk,CUK,CAKUNG,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_cw,CW,CAWANG,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_dar,DAR,DARU,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_dp,DP,DEPOK,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_dpb,DPB,DEPOK BARU,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_drn,DRN,DUREN KALIBATA,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_du,DU,DURI,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_gdd,GDD,GONDANGDIA,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_ggl,GGL,GROGOL,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_gst,GST,GANG SENTIONG,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_jakk,JAKK,JAKARTA KOTA,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_jay,JAY,JAYAKARTA,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_jmu,JMU,JURANG MANGU,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_jng,JNG,JATINEGARA,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_jua,JUA,JUANDA,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_kat,KAT,KARET,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_kby,KBY,KEBAYORAN,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_kds,KDS,KALIDERES,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_kld,KLD,KLENDER,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_kldb,KLDB,KLENDER BARU,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_kmo,KMO,KEMAYORAN,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_kmt,KMT,KRAMAT,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_kpb,KPB,KAMPUNG BANDAN,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_kri,KRI,KRANJI,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_lna,LNA,LENTENG AGUNG,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_mgb,MGB,MANGGA BESAR,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_mj,MJ,MAJA,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_mtr,MTR,MATRAMAN,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_mri,MRI,MANGGARAI,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_tlm,TLM,METLAND TELAGAMURNI,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_nmo,NMO,NAMBO,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_pdrg,PDRG,PONDOK RAJEG,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_pdj,PDJ,PONDOK RANJI,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_pi,PI,PORIS,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_plm,PLM,PALMERAH,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_poc,POC,PONDOK CINA,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_pok,POK,PONDOK JATI,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_prp,PRP,PARUNG PANJANG,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_pse,PSE,PASAR SENEN,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_psg,PSG,PESING,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_psm,PSM,PASAR MINGGU,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_psmb,PSMB,PASAR MINGGU BARU,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_rjw,RJW,RAJAWALI,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_ru,RU,RAWA BUNTU,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_rw,RW,RAWA BUAYA,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_sdm,SDM,SUDIMARA,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_srp,SRP,SERPONG,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_sudb,SUDB,SUDIRMAN BARU,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_sud,SUD,SUDIRMAN,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_sw,SW,SAWAH BESAR,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_tb,TB,TAMBUN,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_teb,TEB,TEBET,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_tej,TEJ,TENJO,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_tgs,TGS,TIGARAKSA,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_thb,THB,TANAH ABANG,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_tko,TKO,TAMAN KOTA,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_jbu,JBU,JAMBU BARU,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_ct,CT,CATANG,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_ckl,CKL,CIKEUSAL,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_wlt,WLT,WALANTAKA,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_kra,KRA,KARANGANTU,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_sg,SG,SERANG,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 0}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_rk,RK,RANGKASBITUNG,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_tojb,TOJB,TONJONG BARU,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_clg,CLG,CILEGON,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_ken,KEN,KRENCENG,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_mer,MER,MERAK,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_bst,BST,BANDARA SOEKARNO HATTA,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_ac,AC,ANCOL,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_ak,AK,ANGKE,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_bjd,BJD,BOJONGGEDE,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_bks,BKS,BEKASI,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_bkst,BKST,BEKASI TIMUR,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_boi,BOI,BOJONG INDAH,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_boo,BOO,BOGOR,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_bpr,BPR,BATU CEPER,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_bua,BUA,BUARAN,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_cbn,CBN,CIBINONG,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_cc,CC,CICAYUR,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_cit,CIT,CIBITUNG,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_cjt,CJT,CILEJIT,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_cki,CKI,CIKINI,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_ckr,CKR,CIKARANG,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_cky,CKY,CIKOYA,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_tng,TNG,TANGERANG,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_tnt,TNT,TANJUNG BARAT,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_tpk,TPK,TANJUNG PRIOK,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_tti,TTI,TANAH TINGGI,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_ui,UI,UNIV. INDONESIA,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
+st_krl_up,UP,UNIV. PANCASILA,KRL,"{'active': True, 'origin': {'daop': 1, 'fg_enable': 1}}",2024-11-12 09:21:27.881102+00,2025-03-30 14:48:15.303+00,1
